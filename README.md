@@ -1,7 +1,8 @@
 ### Hi there 👋
 
 ### About Me
-- 🎓 MSc Student in Artificial Intelligence 
+- 🎓 MSc Student in Artificial Intelligence
+- Operations in Ai Safety 4 Italy [AIS4I](https://ais4i.it/)
 - 💡 Co-founder of [Qursor](https://qursor.it/)
 - 🎙️ Co-founder of [La Centrale Podcast](https://www.youtube.com/@lacentralepodcast)
 - 💡 Co-founder of [AIMugello](https://www.aimugello.it/)
